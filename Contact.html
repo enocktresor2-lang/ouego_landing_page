@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Comment commander | Livraison de matériaux</title>
+
+    <!-- Liaison avec la feuille de style CSS -->
+    <link rel="stylesheet" href="style3.css">
+
+    <!-- Importation de la police Poppins utilisée sur le site -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Bibliothèque d'icônes pour illustrer les étapes de commande -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+
+<body>
+
+    <!-- ==================================================
+         SECTION : COMMENT COMMANDER
+         Présentation du processus de commande et de livraison
+    =================================================== -->
+
+    <section class="commander-section">
+
+
+        <!-- EN-TÊTE DE LA SECTION
+             Présentation du titre et du numéro de commande de l'entreprise -->
+
+        <div class="section-header">
+
+            <div class="header-title">
+
+                <!-- Petit texte introductif -->
+                <span class="section-label">COMMENT COMMANDER</span>
+
+                <!-- Titre principal de la procédure de commande -->
+                <h1>Trois étapes, un seul appel.</h1>
+
+            </div>
+
+
+            <!-- Bouton d'appel direct pour contacter le service commercial -->
+        <!-- <a href="tel:0503261313" class="header-button">
+
+                <i data-lucide="phone"></i>
+
+                Commander au 05 03 26 13 13
+
+            </a>-->
+
+        </div>
+
+
+
+        <!-- ==================================================
+             CONTENEUR DES TROIS ÉTAPES DE COMMANDE
+             Le client suit un processus simple avant la livraison
+        =================================================== -->
+
+        <div class="steps-container">
+
+
+            <!-- Ligne pointillée reliant les trois étapes -->
+            <div class="timeline-line"></div>
+
+
+
+            <!-- ==================================================
+                 ÉTAPE 1 : PASSER UNE COMMANDE
+                 Le client contacte l'entreprise par téléphone
+            =================================================== -->
+
+            <div class="step">
+
+                <!-- Icône représentant l'appel téléphonique -->
+                <div class="step-icon active">
+
+                    <i data-lucide="phone"></i>
+
+                    <!-- Numéro de la première étape -->
+                    <span class="step-number">1</span>
+
+                </div>
+
+
+                <!-- Titre de la première étape -->
+                <h2>Passez votre commande</h2>
+
+
+                <!-- Explication de la prise de commande -->
+                <p>
+                    Un seul numéro pour toutes vos<br class="desktop-break">
+                    commandes.
+                </p>
+
+
+                <!-- Numéro de téléphone cliquable pour joindre l'entreprise -->
+                <a href="tel:0503261313" class="phone-button">
+
+                    <i data-lucide="phone"></i>
+
+                    05 03 26 13 13
+
+                </a>
+
+            </div>
+
+
+
+            <!-- ==================================================
+                 ÉTAPE 2 : PRÉCISER SON BESOIN
+                 Collecte des informations nécessaires à la commande
+            =================================================== -->
+
+            <div class="step">
+
+                <!-- Icône représentant la fiche de commande -->
+                <div class="step-icon">
+
+                    <i data-lucide="clipboard-list"></i>
+
+                    <!-- Numéro de la deuxième étape -->
+                    <span class="step-number">2</span>
+
+                </div>
+
+
+                <!-- Titre de la deuxième étape -->
+                <h2>Précisez votre besoin</h2>
+
+
+                <!-- Présentation des informations demandées au client -->
+                <p>
+                    Nous notons tout en une fois :
+                </p>
+
+
+                <!-- Liste des informations nécessaires à la préparation de la commande -->
+                <div class="details-list">
+
+
+                    <!-- Type de matériau : sable, gravier, ciment, etc. -->
+                    <span class="detail">
+
+                        <i data-lucide="mountain"></i>
+
+                        Produit
+
+                    </span>
+
+
+                    <!-- Quantité de matériaux souhaitée par le client -->
+                    <span class="detail">
+
+                        <i data-lucide="list-filter"></i>
+
+                        Quantité
+
+                    </span>
+
+
+                    <!-- Adresse du chantier ou lieu de réception des matériaux -->
+                    <span class="detail">
+
+                        <i data-lucide="map-pin"></i>
+
+                        Lieu de livraison
+
+                    </span>
+
+
+                    <!-- Date souhaitée pour la réception de la commande -->
+                    <span class="detail">
+
+                        <i data-lucide="calendar"></i>
+
+                        Date
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==================================================
+                 ÉTAPE 3 : LIVRAISON DE LA COMMANDE
+                 Confirmation de la commande et acheminement des matériaux
+            =================================================== -->
+
+            <div class="step">
+
+                <!-- Icône représentant le camion de livraison -->
+                <div class="step-icon">
+
+                    <i data-lucide="truck"></i>
+
+                    <!-- Numéro de la troisième étape -->
+                    <span class="step-number">3</span>
+
+                </div>
+
+
+                <!-- Titre de la troisième étape -->
+                <h2>Nous lançons la livraison</h2>
+
+
+                <!-- Message informant le client de l'expédition de sa commande -->
+                <p>
+                    Votre commande est confirmée et le<br class="desktop-break">
+                    camion part vers votre chantier.
+                </p>
+
+
+                <!-- Indicateurs visuels du suivi de la commande -->
+                <div class="delivery-status">
+
+
+                    <!-- Statut : commande validée par l'entreprise -->
+                    <span class="status confirmed">
+
+                        <i data-lucide="check-circle"></i>
+
+                        Confirmée
+
+                    </span>
+
+
+                    <!-- Flèche indiquant le passage à la livraison -->
+                    <i data-lucide="arrow-right" class="status-arrow"></i>
+
+
+                    <!-- Statut : camion en route vers le chantier du client -->
+                    <span class="status on-road">
+
+                        <span class="orange-dot"></span>
+
+                        Camion en route
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Initialisation des icônes utilisées dans la section -->
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>

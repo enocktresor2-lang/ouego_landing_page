@@ -1,0 +1,536 @@
+
+/* ==========================================================
+   CONFIGURATION GÉNÉRALE DU SITE
+   Réinitialisation des marges et définition de la police
+========================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Police principale et couleur du texte */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #ffffff;
+    color: #003e78;
+}
+
+/* ==========================================================
+   SECTION : COMMENT COMMANDER
+   Espacement général de la section sur la page d'accueil
+========================================================== */
+
+.commander-section {
+    width: 100%;
+    padding: 0 23px;
+    margin: 0 auto;
+}
+
+/* ==========================================================
+   EN-TÊTE DE LA SECTION
+   Contient le titre et le bouton de contact commercial
+========================================================== */
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+/* Texte introductif : COMMENT COMMANDER */
+.section-label {
+    display: block;
+    color: #df3c08;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+/* Titre principal présentant les trois étapes */
+.header-title h1 {
+    font-size: clamp(28px, 4vw, 45px);
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: -1.8px;
+    line-height: 1.2;
+    color: #003e78;
+}
+
+/* ==========================================================
+   BOUTON DE COMMANDE PAR TÉLÉPHONE
+   Permet au visiteur de joindre directement l'entreprise
+========================================================== */
+
+.header-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background: #ff4800;
+    color: white;
+    text-decoration: none;
+
+    padding: 17px 29px;
+    border-radius: 50px;
+
+    font-size: 17px;
+    font-weight: 800;
+    white-space: nowrap;
+
+    /* Ombre donnant du relief au bouton d'appel */
+    box-shadow: 0 12px 25px rgba(255, 72, 0, 0.25);
+
+    transition: 0.3s ease;
+}
+
+/* Icône de téléphone du bouton */
+.header-button svg {
+    width: 20px;
+    height: 20px;
+    stroke-width: 2.5;
+}
+
+/* Animation au survol du bouton de commande */
+.header-button:hover {
+    background: #e83e00;
+    transform: translateY(-3px);
+}
+
+/* ==========================================================
+   CONTENEUR DES TROIS ÉTAPES
+   Fond gris clair regroupant le parcours de commande
+========================================================== */
+
+.steps-container {
+    position: relative;
+
+    width: 100%;
+    min-height: 355px;
+
+    /* Fond et arrondis du bloc de présentation */
+    background: #f3f7fb;
+    border-radius: 32px;
+
+    /* Organisation des trois étapes sur une seule ligne */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    padding: 52px 35px 40px;
+}
+
+/* ==========================================================
+   LIGNE DE PROGRESSION
+   Relie visuellement les trois étapes de la commande
+========================================================== */
+
+.timeline-line {
+    position: absolute;
+
+    /* Positionnement de la ligne derrière les icônes */
+    top: 88px;
+    left: 20%;
+    right: 20%;
+
+    /* Apparence de la ligne pointillée */
+    border-top: 4px dashed #bfd2e5;
+}
+
+/* ==========================================================
+   BLOCS INDIVIDUELS DES ÉTAPES
+   Chaque bloc présente une action du processus commercial
+========================================================== */
+
+.step {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+
+/* ==========================================================
+   ICÔNES DES ÉTAPES
+   Illustrations de l'appel, de la fiche de commande et du camion
+========================================================== */
+
+.step-icon {
+    width: 76px;
+    height: 76px;
+
+    background: #ffffff;
+    border: 1px solid #dce7f2;
+    border-radius: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    /* Légère ombre sous les icônes */
+    box-shadow: 0 10px 20px rgba(0, 50, 100, 0.06);
+
+    margin-bottom: 18px;
+}
+
+/* Apparence des icônes de chaque étape */
+.step-icon svg {
+    width: 29px;
+    height: 29px;
+    color: #0060a9;
+    stroke-width: 2.3;
+}
+
+/* Mise en évidence de la première étape : prise de commande */
+.step-icon.active {
+    background: #ff4800;
+    border-color: #ff4800;
+
+    box-shadow: 0 12px 25px rgba(255, 72, 0, 0.22);
+}
+
+/* Icône blanche sur le fond orange de la première étape */
+.step-icon.active svg {
+    color: #ffffff;
+}
+
+/* ==========================================================
+   NUMÉROTATION DES TROIS ÉTAPES
+   Indique l'ordre chronologique du processus de commande
+========================================================== */
+
+.step-number {
+    position: absolute;
+
+    top: -12px;
+    right: -12px;
+
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #003e78;
+    color: #ffffff;
+
+    border: 3px solid #f3f7fb;
+    border-radius: 50%;
+
+    font-size: 14px;
+    font-weight: 800;
+}
+
+/* ==========================================================
+   TITRES DES TROIS ÉTAPES
+   Décrit les actions que doit suivre le client
+========================================================== */
+
+.step h2 {
+    color: #003e78;
+
+    font-size: 23px;
+    font-weight: 900;
+    font-style: italic;
+
+    letter-spacing: -0.8px;
+    line-height: 1.3;
+
+    margin-bottom: 10px;
+}
+
+/* ==========================================================
+   TEXTES EXPLICATIFS
+   Informations complémentaires sur chaque étape
+========================================================== */
+
+.step p {
+    color: #536982;
+
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.7;
+
+    margin-bottom: 16px;
+}
+
+/* ==========================================================
+   BOUTON DU NUMÉRO DE CONTACT
+   Numéro utilisé pour passer une commande de matériaux
+========================================================== */
+
+.phone-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+
+    background: #ffffff;
+    border: 2px solid #c9dced;
+
+    border-radius: 50px;
+
+    padding: 9px 19px;
+
+    color: #003e78;
+    text-decoration: none;
+
+    font-size: 19px;
+    font-weight: 800;
+
+    transition: 0.3s ease;
+}
+
+/* Icône d'appel du numéro de contact */
+.phone-button svg {
+    width: 18px;
+    height: 18px;
+    color: #ff4800;
+}
+
+/* Effet au survol du numéro de téléphone */
+.phone-button:hover {
+    border-color: #ff4800;
+    transform: translateY(-2px);
+}
+
+/* ==========================================================
+   INFORMATIONS DE LA COMMANDE
+   Produit, quantité, lieu de livraison et date souhaitée
+========================================================== */
+
+.details-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-width: 280px;
+}
+
+/* Petites étiquettes présentant les informations demandées */
+.detail {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    background: #ffffff;
+    border: 1px solid #dce7f2;
+
+    border-radius: 30px;
+
+    padding: 8px 12px;
+
+    color: #003e78;
+    font-size: 13px;
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+/* Icônes illustrant les informations de commande */
+.detail svg {
+    width: 15px;
+    height: 15px;
+    color: #0060a9;
+    stroke-width: 2;
+}
+
+/* ==========================================================
+   STATUT DE LA LIVRAISON
+   Indique la confirmation et le départ du camion
+========================================================== */
+
+.delivery-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+/* Style commun aux étiquettes de suivi de livraison */
+.status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    background: #ffffff;
+    border: 1px solid #dce7f2;
+
+    border-radius: 30px;
+
+    padding: 9px 12px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+/* Icône verte indiquant que la commande est confirmée */
+.confirmed svg {
+    width: 16px;
+    height: 16px;
+    color: #20a45c;
+    fill: #20a45c;
+    stroke: white;
+}
+
+/* Flèche reliant la confirmation au départ du camion */
+.status-arrow {
+    width: 15px;
+    height: 15px;
+    color: #91a4b8;
+}
+
+/* Point orange signalant le camion en route */
+.orange-dot {
+    width: 10px;
+    height: 10px;
+
+    background: #ff9d00;
+    border-radius: 50%;
+}
+
+/* ==========================================================
+   RESPONSIVE : TABLETTES
+   Adaptation des textes et des boutons aux écrans moyens
+========================================================== */
+
+@media (max-width: 900px) {
+
+    /* Réorganisation de l'en-tête */
+    .section-header {
+        align-items: flex-start;
+    }
+
+    /* Réduction du bouton de commande */
+    .header-button {
+        padding: 14px 18px;
+        font-size: 14px;
+    }
+
+    /* Réduction des titres des étapes */
+    .step h2 {
+        font-size: 19px;
+    }
+
+    /* Adaptation des textes explicatifs */
+    .step p {
+        font-size: 13px;
+    }
+
+    /* Réduction des espaces intérieurs */
+    .steps-container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    /* Adaptation des étiquettes de livraison */
+    .delivery-status {
+        gap: 5px;
+    }
+
+    .status {
+        font-size: 11px;
+        padding: 8px;
+    }
+}
+
+/* ==========================================================
+   RESPONSIVE : TÉLÉPHONES MOBILES
+   Affichage vertical des trois étapes sur petits écrans
+========================================================== */
+
+@media (max-width: 650px) {
+
+    /* Réduction des marges latérales de la section */
+    .commander-section {
+        padding: 0 15px;
+    }
+
+    /* Affichage vertical du titre et du bouton d'appel */
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        margin-bottom: 25px;
+    }
+
+    /* Adaptation du titre principal */
+    .header-title h1 {
+        font-size: 32px;
+    }
+
+    /* Adaptation du bouton de commande */
+    .header-button {
+        font-size: 14px;
+        padding: 14px 22px;
+    }
+
+    /* Passage des trois étapes en une seule colonne */
+    .steps-container {
+        grid-template-columns: 1fr;
+        gap: 38px;
+
+        padding: 35px 18px;
+        border-radius: 25px;
+    }
+
+    /* Transformation de la ligne horizontale en ligne verticale */
+    .timeline-line {
+        top: 70px;
+        bottom: 70px;
+        left: 50%;
+
+        width: 0;
+        border-top: none;
+        border-left: 4px dashed #bfd2e5;
+
+        transform: translateX(-50%);
+    }
+
+    /* Ajustement des icônes sur mobile */
+    .step-icon {
+        width: 70px;
+        height: 70px;
+    }
+
+    /* Adaptation des titres */
+    .step h2 {
+        font-size: 21px;
+    }
+
+    /* Adaptation des paragraphes */
+    .step p {
+        font-size: 14px;
+    }
+
+    /* Suppression des retours à la ligne forcés */
+    .desktop-break {
+        display: none;
+    }
+
+    /* Adaptation des informations de commande */
+    .details-list {
+        max-width: 300px;
+    }
+
+    /* Adaptation du suivi de livraison */
+    .delivery-status {
+        max-width: 100%;
+    }
+
+}
